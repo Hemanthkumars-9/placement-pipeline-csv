@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+
+# Ignore generated files
+attendance_log.csv
+attendance_fingerprints.csv
+students_master_updated.csv
+review_unmatched.csv
+class_summaries/
+
+# Ignore Windows junk
+Thumbs.db
+desktop.ini

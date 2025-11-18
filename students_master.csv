@@ -1,0 +1,4 @@
+student_id,name,email,phone,class_id,admission_year,degree
+S001,Anita Sharma,anita.sharma@gmail.com,9876543210,CSE-2025-A,2021,B.Tech CSE
+S002,Raj Kumar,raj.kumar@gmail.com,9123456780,CSE-2025-A,2021,B.Tech CSE
+S003,Meera Iyer,meera.iyer@gmail.com,9090909090,CSE-2025-A,2021,B.Tech CSE
